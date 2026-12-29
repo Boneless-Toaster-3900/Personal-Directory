@@ -1,0 +1,10 @@
+💡   Warning: Storage is dangerously low (92%).
+Continue anyway? [y/N] (auto-n in 60s): y
+
+  💡    Required: 4 CPU, 6144MB RAM | Current: 2 CPU, 4096MB RAM
+Please ensure that the immich LXC is configured with at least 4 vCPU and 6144 MB RAM for the build process.
+
+  💡    May cause data loss!
+Continue update with under-provisioned LXC? [y/N] (auto-n in 60s): 
+  ✖️    Exiting based on user input.
+root@immich:~#
